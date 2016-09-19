@@ -126,6 +126,10 @@ public class LoginViewModel extends BaseObservable {
 
 It is important to note the `notifyChange()` - in order for the UI to update the errors, this needs to be called.
 
+### Annotation Name Customisation
+
+The `name` parameter for any rule annotation can be changed from the default value (`emailError`, `passwordError`, etc). Changing this changes the validator fields associated with it. For instance, `@Email(name="anotherName")` would mean the validate method would become `validator.validateAnotherName` and the error method would become `validator.getAnotherNameError()`
+
 ### Ending Off
 
 And thats it - the ViewModelValidator is setup! Check the rest of the Wiki for the other types of rules.
