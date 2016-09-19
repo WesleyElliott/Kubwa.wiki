@@ -69,5 +69,5 @@ Required:
  - `errorMessage` (String resource of the error to display)
 
 Optional:
- - `name` (Name associated with the field, defaults to `rangeError`)
+ - `name` (Name associated with the field, defaults to `spinnerError`)
  - `value` (The value of the minimum index spinner, defaults to -1. Ie, if any selection is required, leave as -1. If the first item is a hint, then the user needs to select something greater than 0, so `value` should be set to 0)
