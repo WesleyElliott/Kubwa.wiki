@@ -55,7 +55,7 @@ Required:
  - `errorMessage` (String resource of the error to display)
 
 Optional:
- - `name` (Name associated with the field, defaults to `rangeError`)
+ - `name` (Name associated with the field, defaults to `creditCardError`)
  - `types` (A list of credit card types to be validated, defaults to `{CreditCardRule.Type.VISA, CreditCardRule.Type.MASTERCARD}`
 
 ### Credit Card Types
