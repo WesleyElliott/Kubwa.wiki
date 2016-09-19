@@ -61,5 +61,5 @@ Required:
  - `errorMessage` (String resource of the error to display)
 
 Optional:
- - `name` (Name associated with the field, defaults to `passwordError` and `confirmPasswordError`)
+ - `name` (Name associated with the field, defaults to `checkedError`)
  - `value` (Whether or not the checkbox should be checked or not to pass validation, defaults to `true`)
