@@ -68,5 +68,5 @@ Required:
  - `errorMessage` (String resource of the error to display)
 
 Optional:
- - `name` (Name associated with the field, defaults to `passwordError` and `confirmPasswordError`)
+ - `name` (Name associated with the field, defaults to `minError` and `maxError`)
  - `value` (The value to validate against - `min` greater than `value`, `max` less than `value`, defaults to 0, for both `min` and `max`)
