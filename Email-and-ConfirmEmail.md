@@ -26,11 +26,11 @@ public class LoginViewModel extends BaseObservable {
     }
 
     public String getEmailError() {
-         return validator.getEmailError();
+         return validator.getEmailErrorMessage();
     }
 
     public String getConfirmEmailError() {
-         return validator.getConfirmEmailError();
+         return validator.getConfirmEmailErrorMessage();
     }
 }
 ```
