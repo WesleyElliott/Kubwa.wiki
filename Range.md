@@ -3,7 +3,7 @@
 To validate a range, the annotation is:
 
 ``` java
-@Range(errorMessage = R.string.minError, min = 10, max = 100, includeBounds = true)
+@Range(errorMessage = R.string.rangeError, min = 10, max = 100, includeBounds = true)
 public class LoginViewModel extends BaseObservable {
     ....
 }
