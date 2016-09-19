@@ -30,7 +30,7 @@ public class LoginViewModel extends BaseObservable {
     }
 
     public String getMaxError() {
-         return validator.getMaxError();
+         return validator.getMaxErrorMessage();
     }
 }
 ```
