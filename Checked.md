@@ -28,7 +28,7 @@ public class LoginViewModel extends BaseObservable {
     }
 
     public String getCheckedError() {
-         return validator.getCheckedError();
+         return validator.getCheckedErrorMessage();
     }
 }
 ```
