@@ -23,7 +23,7 @@ public class LoginViewModel extends BaseObservable {
     }
 
     public String getRangeError() {
-         return validator.getRangeError();
+         return validator.getRangeErrorMessage();
     }
 }
 ```
