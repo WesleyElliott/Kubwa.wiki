@@ -9,7 +9,7 @@ public class LoginViewModel extends BaseObservable {
     ....
 }
 ```
-The validation and an important method needed to update the `checked` variable is shown below:
+The validation:
 ``` java
 public class LoginViewModel extends BaseObservable {
     
