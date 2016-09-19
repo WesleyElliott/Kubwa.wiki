@@ -62,6 +62,10 @@ The layout would look like the example in [Basics](https://github.com/WesleyElli
 </layout>
 ```
 
-### Customisation
+### Annotation Options
 
-As with all rule annotations, certain parts can be customised. Although `errorMessage` is required, you have the option to change the `name` from the default (`emailError` and `confirmEmailError`). Changing this changes the validator fields associated with it. For instance, `@Email(name="anotherName")` would mean the validate method would become `validator.validateAnotherName` and the error method would become `validator.getAnotherNameError()`
+Required:
+ - `errorMessage` (String resource of the error to display)
+
+Optional:
+ - `name` (Name associated with the field, defaults to `emailError` and `confirmEmailError`)
