@@ -114,12 +114,12 @@ public class LoginViewModel extends BaseObservable {
 
     // Returns the error if invalid, or null if valid
     public String getEmailError() {
-        return validator.getEmailError();
+        return validator.getEmailErrorMessage();
     }
 
     // Returns the error if invalid, or null if valid
     public String getPasswordError() {
-        return validator.getPasswordError();
+        return validator.getPasswordErrorMessage();
     }
 }
 ```
